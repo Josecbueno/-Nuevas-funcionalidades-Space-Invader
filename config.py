@@ -3,6 +3,7 @@ WIDTH = 800
 HEIGHT = 600
 FPS = 60
 BACKGROUND_COLOR = (0, 0, 0)  # Black background
+BACKGROUND_IMAGE = "graham-holtshausen-fUnfEz3VLv4-unsplash.jpg"
 PLAYER_COLOR = (60, 140, 255)  # Blue player
 PLAYER_COLOR2 = (255, 140, 60)  # Orange player
 PLAYER_SPEED = 6  # Speed of the player movement
@@ -15,8 +16,8 @@ BLINK_INTERVAL = 100  # Milliseconds between blinks while invulnerable
 PLAYER_MAX_LIVES = 5  # Lives can never go above this value with power-ups
 
 # Player sprites (Kenney Space Shooter Remastered, inside the assets folder)
-PLAYER_IMAGE = "playerShip1_blue.png"  # Player 1 ship
-PLAYER2_IMAGE = "playerShip1_orange.png"  # Player 2 ship
+PLAYER_IMAGE = "Bombardino-Crocodillo-Viral-TikTok-Meme-Transparent.png"  # Player 1 ship
+PLAYER2_IMAGE = "Bombini-Gusini-TikTok-Meme-Viral-Trend.png"  # Player 2 ship
 PLAYER_WIDTH = 60  # Width in pixels; the height keeps the image proportions
 
 # Power-ups
@@ -25,17 +26,17 @@ POWERUP_SIZE = 30  # Width of the power-up in pixels
 POWERUP_FALL_SPEED = 3  # Pixels per frame
 POWERUP_DURATION = 5000  # Milliseconds that temporary effects (speed, shield) last
 SPEED_BOOST_AMOUNT = 4  # Extra speed given by the speed power-up
-SPEED_POWERUP_IMAGE = "powerupYellow_bolt.png"  # Image of the speed power-up
-LIFE_POWERUP_IMAGE = "pill_green.png"  # Image of the extra life power-up
-SHIELD_POWERUP_IMAGE = "powerupBlue_shield.png"  # Image of the shield power-up
+SPEED_POWERUP_IMAGE = "red_bull_PNG33.png"  # Image of the speed power-up
+LIFE_POWERUP_IMAGE = "pngaaa.com-1255049.png"  # Image of the extra life power-up
+SHIELD_POWERUP_IMAGE = "Windows_Defender_Logo-663x700.png"  # Image of the shield power-up
 
 OBSTACLE_MIN_SIZE = 20  # Minimum obstacle size in pixels
 OBSTACLE_MAX_SIZE = 70  # Maximum obstacle size in pixels
 
 # Meteor sprites: each obstacle picks one at random
 METEOR_IMAGES = [
-    "meteorBrown_big1.png", "meteorBrown_big2.png", "meteorBrown_big3.png",
-    "meteorGrey_big1.png", "meteorGrey_big2.png", "meteorGrey_big3.png",
+    "Brr-Brr-Patapim-PNG.png", "La-Vaca-Saturno-Saturnita-PNG.png", "Lirili-Larila-Elephant-PNG.png",
+    "Tralalero-Tralala-PNG.png", "Boneca-Ambalabu-PNG.png", "Tung-Tung-Tung-Sahur-PNG.png",
 ]
 
 SPAWN_OBSTACLE_DELAY = 500 #milliseconds

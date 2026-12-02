@@ -9,6 +9,7 @@ class Player:
     def __init__(self, x, y, color=PLAYER_COLOR, speed=PLAYER_SPEED, image_name=PLAYER_IMAGE):
         """Initialize the player with a position, a color for the HUD and a ship image"""
         self.image = load_image(image_name, PLAYER_WIDTH)
+        self.mask = pygame.mask.from_surface(self.image)
         self.rect = self.image.get_rect(topleft=(x, y))  # The rect takes the size of the image
         self.start_position = (x, y)  # Remember the spawn point for restarts
         self.color = color
